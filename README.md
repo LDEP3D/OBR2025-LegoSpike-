@@ -8,5 +8,6 @@ Lembrando que o objetivo, além da competição, é o seu aprendizado.
 
 Se você irá competir, aproveite e tenha uma boa sorte no processo! 🤝
 
-# Autores
-- @n1colas10
+## Autores
+- Nícolas Aragão (@n1colas10)
+- Gabriel Azevedo (@gabrielazvd8)
