@@ -7,3 +7,6 @@ O código pode ser utilizado como base para o desenvolvimento do seu robô de co
 Lembrando que o objetivo, além da competição, é o seu aprendizado.
 
 Se você irá competir, aproveite e tenha uma boa sorte no processo! 🤝
+
+# Autores
+- @n1colas10
